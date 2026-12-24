@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reference Form</title>
+</head>
+<body>
+    <h1>Reference Form</h1>
+    <form action="/submit-reference" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="Father Name">Father Name:</label>
+        <input type="text" id="Father Name" name="Father Name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="Gender">Gender:</label><br>
+        <label for="Male">Male</label>
+        <input type="radio" id="Male" name="Gender" value="Male" required> 
+        <label for="Female">Female</label>
+        <input type="radio" id="Female" name="Gender" value="Female" required> 
+        <label for="Other">Other</label>
+        <input type="radio" id="Other" name="Gender" value="Other" required><br><br>
+
+        <label for="DOB">DOB</label>
+        <input type="date" id="DOB" name="DOB" required>
+        <br><br>
+        
+        <label for="Courses">Courses</label>
+        <select>
+            <option>Civil</option>
+            <option>Electrical</option>
+            <option selected>Compter Science</option>
+        </select><br><br>
+
+        <label for="Bio">Bio</label>
+        <textarea id="Bio" name="Bio" rows="5" cols="40" required></textarea><br><br>
+        
+        <label for="file">Upload Resume:</label>
+        <input type="file" id="file" name="file" required><br><br>
+
+        <label for="Hobbies">Hobbies:</label><br>
+        <label for="Hobbies">Cricket</label>
+        <input type="checkbox" id="Hobbies" name="Hobbies" value="Cricket">
+        <label for="Hobbies">Hockey</label>
+        <input type="checkbox" id="Hobbies" name="Hobbies" value="Hockey">        
+        <label for="Hobbies">Ludo</label>
+        <input type="checkbox" id="Hobbies" name="Hobbies" value="Ludo"><br>
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
